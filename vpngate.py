@@ -84,7 +84,7 @@ DEFAULT_EDGE_HOSTS = [
     "cf.licdn.top:443",
     "freeyx.cloudflare88.eu.org:443",
     "bestcf.onecf.eu.org:443",
-    "icook.tw:443",
+    "www.galgamex.net:443",
     "www.visa.com.sg:443",
     "www.csgo.com:443",
     "ip.sb:443",
